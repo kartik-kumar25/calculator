@@ -1,0 +1,145 @@
+.content-header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 540px;
+}
+.toggle-bar-container{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.toggle-bar-container p{
+    font-size: 14px;
+    color: hsl(0, 100%, 100%);
+    font-weight: 500;
+    font-family: League Spartan;
+}
+.toggle-bar {
+    background-color: hsl(223, 31%, 20%);
+    border-radius: 15px;
+    width: 60px;
+    height: 22px;
+    position: relative;
+    cursor: pointer;
+    margin-left: 15px;
+}
+.circle-shape {
+    background-color: hsl(6, 63%, 50%);
+    width: 15px;
+    height: 14px;
+    border-radius: 50%;
+    position: absolute;
+    top: 4px;
+    left: 5px;
+    transition: transform 0.2s ease;
+}
+.toggle-bar.theme-1 .circle-shape {
+    transform: translateX(0px);
+}
+.toggle-bar.theme-2 .circle-shape {
+    transform: translateX(17px);
+}
+.toggle-bar.theme-3 .circle-shape {
+    transform: translateX(34px);
+}
+
+
+
+/* ///////////// CHANGE THE COLORS /////////// */
+
+
+/*/////////////// THEME-2 /////////////// */
+.main-theme-2{
+    background-color: hsl(0, 0%, 90%);
+}
+.main-theme-2, .main-theme-2 .content-header, .main-theme-2 p, .main-theme-2 button, .main-theme-2 .output-section{
+    color: hsl(60, 10%, 19%);
+}
+.main-theme-2 .js-commands{
+    color: hsl(0, 100%, 100%);
+}
+.main-theme-2 .toggle-bar{
+    background-color: hsl(0, 5%, 81%);
+}
+.main-theme-2 .circle-shape{
+    background-color: hsl(25, 98%, 40%);
+}
+.main-theme-2 .output-container{
+    background-color: hsl(0, 0%, 93%);
+}
+.main-theme-2 .keypad{
+    background-color: hsl(0, 5%, 81%);
+}
+.main-theme-2 .keypad button{
+    box-shadow:0 4px hsl(35, 11%, 61%);
+}
+.main-theme-2 .keypad button:active{
+    background-color: hsl(0, 0%, 90%);
+    box-shadow:0 1px hsl(35, 11%, 61%);
+}
+.main-theme-2 .keypad .js-commands{
+    background-color: hsl(185, 42%, 37%);
+    box-shadow: 0 4px hsl(185, 58%, 25%);
+}
+.main-theme-2 .keypad .js-commands:active{
+    background-color: hsl(185, 42%, 47%);
+    box-shadow: 0 1px hsl(185, 58%, 25%);
+}
+.main-theme-2 .keypad .equal-button{
+    background-color: hsl(25, 98%, 40%);
+    box-shadow: 0 4px hsl(25, 99%, 27%);
+}
+.main-theme-2 .keypad .equal-button:active{
+    background-color: hsl(25, 98%, 50%);
+    box-shadow: 0 1px hsl(25, 99%, 27%);
+}
+
+/*/////////////// THEME-3 /////////////// */
+.main-theme-3{
+    background-color: hsl(268, 75%, 9%);
+}
+.main-theme-3, .main-theme-3 .content-header, .main-theme-3 p, .main-theme-3 button, .main-theme-3 .output-section{
+    color: hsl(52, 100%, 62%);
+}
+.main-theme-3 .js-commands{
+    color: hsl(0, 100%, 100%);
+}
+.main-theme-3 .toggle-bar{
+    background-color: hsl(268, 71%, 12%);
+}
+.main-theme-3 .circle-shape{
+    background-color: hsl(176, 100%, 44%);
+}
+.main-theme-3 .output-container{
+    background-color: hsl(268, 71%, 12%);
+}
+.main-theme-3 .keypad{
+    background-color: hsl(268, 71%, 12%);
+}
+.main-theme-3 .keypad button{
+    background-color: hsl(268, 47%, 21%);
+    box-shadow: 0 4px hsl(290, 70%, 36%);
+}
+.main-theme-3 .keypad button:active{
+    background-color: hsl(290, 95%, 17%);
+    box-shadow: 0 1px hsl(290, 70%, 36%);
+}
+.main-theme-3 .keypad .js-commands{
+    background-color: hsl(281, 89%, 26%);
+    box-shadow: 0 4px hsl(285, 91%, 52%);
+}
+.main-theme-3 .keypad .js-commands:active{
+    background-color: hsl(281, 43%, 37%);
+    box-shadow: 0 1px hsl(285, 91%, 52%);
+}
+.main-theme-3 .keypad .equal-button{
+    color: hsl(60, 10%, 19%);
+    background-color: hsl(176, 100%, 44%);
+    box-shadow: 0 4px hsl(177, 92%, 70%);
+}
+.main-theme-3 .keypad .equal-button:active{
+    background-color: hsl(177, 92%, 70%);
+    box-shadow: 0 1px hsl(177, 92%, 70%);
+}

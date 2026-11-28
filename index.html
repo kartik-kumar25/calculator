@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Frontend Mentor | Calculator app</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  
+  <style>
+    
+  </style>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles/general.css">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="stylesheet" href="styles/toggleBar.css">
+  
+  <!-- FONTS -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@100..900&display=swap" rel="stylesheet">
+
+</head>
+<body class="main-theme-1">
+  <main class="main-content">
+    <header class="content-header-container">
+      <h1 class="content-header">calc</h1>
+      <div class="toggle-bar-container">
+        <p>THEME</p>
+        <div class="toggle-bar theme-1">
+          <div class="circle-shape"></div>
+        </div>
+      </div>
+    </header>
+    <section class="output-container">
+      <div class="output-section js-output-section">0</div>
+    </section>
+    <section class="keypad" role="group" aria-label="Calculator keypad">
+      <button class="number-button js-button" data-value="7">7</button>
+      <button class="number-button js-button" data-value="8">8</button>
+      <button class="number-button js-button" data-value="9">9</button>
+      <button class="number-button delete-button js-delete-button js-commands" data-action="delete">DEL</button>
+      <button class="number-button js-button" data-value="4">4</button>
+      <button class="number-button js-button" data-value="5">5</button>
+      <button class="number-button js-button" data-value="6">6</button>
+      <button class="number-button js-button js-special-button" data-value="+">+</button>
+      <button class="number-button js-button" data-value="1">1</button>
+      <button class="number-button js-button" data-value="2">2</button>
+      <button class="number-button js-button" data-value="3">3</button>
+      <button class="number-button js-button js-special-button" data-value="-">-</button>
+      <button class="number-button js-button js-special-button" data-value=".">.</button>
+      <button class="number-button js-button" data-value="0">0</button>
+      <button class="number-button js-button js-special-button" data-value="/">/</button>
+      <button class="number-button js-button js-special-button" data-value="x">x</button>
+      <button class="number-button reset-button js-commands js-reset-button" data-action="reset">RESET</button>
+      <button class="number-button equal-button js-commands js-equal-button" data-action="equals">=</button>
+    </section>
+  </main>
+
+  
+  <footer class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>. 
+    Coded by <a href="https://www.frontendmentor.io/profile/kartik-kumar25">Kartik Kumar</a>.
+  </footer>
+</body>
+<script src="scripts/script.js"></script>
+</html>
